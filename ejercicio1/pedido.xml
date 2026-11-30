@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pedido id="PED-2026-001">
+  <destinatario>Juan Pérez</destinatario>
+  <articulo codigo="ART-992">
+    <nombre>Teclado Mecánico</nombre>
+    <unidades>1</unidades>
+    <precio moneda="EUR">75.00</precio>
+  </articulo>
+  <direccion>
+    <calle>Av. Principal</calle>
+    <numero>123</numero>
+    <piso>2</piso>
+    <letra>B</letra>
+  </direccion>
+  <fecha_entrega>2026-10-05</fecha_entrega>
+</pedido>

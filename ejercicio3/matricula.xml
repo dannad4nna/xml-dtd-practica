@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE matricula SYSTEM "matricula.dtd">
+<matricula>
+  <personal>
+    <dni>12345678A</dni>
+    <nombre>Sandy Henry</nombre>
+    <titulacion>Ingenieria en Sistemas </titulacion>
+    <curso_academico>2027-2028</curso_academico>
+    <domicilios>
+      <domicilio tipo="familiar">Calle 10, Madrid</domicilio>
+      <domicilio tipo="habitual">Av. Universidad 4, Hermosillo</domicilio>
+    </domicilios>
+  </personal>
+  <pago>
+    <tipo_matricula>ordinaria</tipo_matricula>
+  </pago>
+</matricula>
